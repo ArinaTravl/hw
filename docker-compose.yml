@@ -1,0 +1,16 @@
+version: "3.8"
+
+services:
+  auth-service:
+    build: ./auth-service
+    ports:
+      - "5000:5000"
+    env_file:
+      - ./auth-service/.env
+
+  calculator-service:
+    build: ./calculator-service
+    ports:
+      - "5001:5001"
+    env_file:
+      - ./calculator-service/.env
